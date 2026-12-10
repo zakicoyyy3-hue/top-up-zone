@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: topup-zone
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: topup-zone-data
+      mountPath: /app/data
+      sizeGB: 1
